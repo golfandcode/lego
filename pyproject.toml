@@ -1,0 +1,11 @@
+[tool.pyright]
+include = ["src"]
+stubPath = "typings"
+extraPaths = ["typings"]
+pythonVersion = "3.9"
+typeCheckingMode = "basic"
+reportMissingModuleSource = "none"
+
+[tool.black]
+line-length = 110
+target-version = ["py39"]

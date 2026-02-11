@@ -1,0 +1,19 @@
+{
+    "python.analysis.typeshedPaths": [],
+    "python.analysis.stubPath": "typings",
+    "python.analysis.extraPaths": [
+        "typings"
+    ],
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingModuleSource": "none"
+    },
+    "python.languageServer": "Pylance",
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true
+    },
+    "black-formatter.args": [
+        "--line-length", "110",
+        "--target-version", "py39"
+    ]
+}
