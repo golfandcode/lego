@@ -44,7 +44,6 @@ This is a LEGO SPIKE Prime robotics project. Code in `src/` runs on the SPIKE Pr
 │   ├── device/
 │   └── orientation/
 ├── src/               # Python programs that run on the Hub
-│   ├── rye_bot.py                # Example robot program
 │   └── follow_the_blue_line.py   # Line-following rover
 └── docs/              # Notes and reference material
 ```
